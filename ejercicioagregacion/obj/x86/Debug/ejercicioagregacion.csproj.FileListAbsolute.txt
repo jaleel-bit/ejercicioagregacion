@@ -1,0 +1,5 @@
+C:\Users\AREA PROGRAMACION\Documents\SharpDevelop Projects\ejercicioagregacion\ejercicioagregacion\obj\x86\Debug\ejercicioagregacion.csprojResolveAssemblyReference.cache
+C:\Users\AREA PROGRAMACION\Documents\SharpDevelop Projects\ejercicioagregacion\ejercicioagregacion\bin\Debug\ejercicioagregacion.exe
+C:\Users\AREA PROGRAMACION\Documents\SharpDevelop Projects\ejercicioagregacion\ejercicioagregacion\bin\Debug\ejercicioagregacion.pdb
+C:\Users\AREA PROGRAMACION\Documents\SharpDevelop Projects\ejercicioagregacion\ejercicioagregacion\obj\x86\Debug\ejercicioagregacion.exe
+C:\Users\AREA PROGRAMACION\Documents\SharpDevelop Projects\ejercicioagregacion\ejercicioagregacion\obj\x86\Debug\ejercicioagregacion.pdb
